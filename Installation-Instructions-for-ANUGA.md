@@ -46,13 +46,13 @@ Our preferred method of installing `anuga` and updating is to use `git` (Though 
 To obtain the anuga repo from github use `git clone` i.e.
 
 ```
-git clone git@github.com:anuga-community/anuga_core.git
+git clone git@github.com:20-S2-2-C-Flood-Modelling/anuga_core.git
 ```
 
 Or, if you don't have the key, try:
 
 ```
-git clone https://github.com/anuga-community/anuga_core.git
+git clone https://github.com/20-S2-2-C-Flood-Modelling/anuga_core.git
 ```
 
 ## ANUGA python package dependencies
