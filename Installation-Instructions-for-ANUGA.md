@@ -163,7 +163,7 @@ Then, just follow the ***Installation instruction for ANUGA on Ubuntu*** to inst
 
 
 
-# Installation instruction for PySWMM
+# Installation instruction for PySWMM on Ubuntu
 
 ## Install PySWMM
 
@@ -248,7 +248,7 @@ Also take `model_rain.inp` for examples:
 
 See more details about the calling methods of more module interfaces:  https://pyswmm.readthedocs.io/en/latest/reference/
 
-# Installation instruction for SWMM
+# Installation instruction for SWMM on Windows
 
 < TODO >
 
