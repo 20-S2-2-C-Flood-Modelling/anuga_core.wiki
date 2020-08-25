@@ -1,3 +1,8 @@
+# Table of Contents
+[Installation instruction for ANUGA on Ubuntu]#installation-instruction-for-anuga-on-ubuntu
+
+
+
 # Introduction
 
 This page describes how to use `miniconda` to install `anuga` on Ubuntu. It allows you to only install the packages that are needed (so is a bit quicker).
