@@ -2,9 +2,10 @@
 
 - [Introduction](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Instructions-for-ANUGA#introduction)
 - [Installation instruction for ANUGA on Ubuntu](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Instructions-for-ANUGA#installation-instruction-for-anuga-on-ubuntu)
-- [Installation instruction for ANUGA on Windows 10 using Ubuntu on Windows](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Instructions-for-ANUGA#installation-instruction-for-anuga-on-windows-10-using-ubuntu-on-windows)
+- [Installation instruction for ANUGA on Windows 10 using 'Ubuntu on Windows'](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Instructions-for-ANUGA#installation-instruction-for-anuga-on-windows-10-using-ubuntu-on-windows)
 - [Conclusion](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Instructions-for-ANUGA#conclusion)
-
+  - [More Information](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Instructions-for-ANUGA#more-information)
+  - [Updating for ANUGA](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Instructions-for-ANUGA#updating-for-anuga)
 # Introduction
 
 This page describes how to use `miniconda` to install `anuga` on Ubuntu. It allows you to only install the packages that are needed (so is a bit quicker).
