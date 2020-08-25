@@ -1,5 +1,6 @@
 # Table of Contents
-[Installation instruction for ANUGA on Ubuntu]#installation-instruction-for-anuga-on-ubuntu
+
+[Installation instruction for ANUGA on Ubuntu](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Instructions-for-ANUGA#installation-instruction-for-anuga-on-ubuntu)
 
 
 
