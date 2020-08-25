@@ -21,7 +21,7 @@ Then, you can run some quick examples that steps through a simulation using `pyt
 
 There are many samples in `tests/data/` in folder `pyswmm`, and you can try any one of them.
 
-**Note that: ** The path in the code below just **might** default to `miniconda3/lib/python3.8/site-packages/pyswmm/tests/data/model_rain.inp`
+**Note that** : The path in the code below just **might** default to `miniconda3/lib/python3.8/site-packages/pyswmm/tests/data/model_rain.inp`
 
 But it depends on your computer's path settings.
 
