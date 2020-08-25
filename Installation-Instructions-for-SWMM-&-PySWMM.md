@@ -1,4 +1,8 @@
 
+# Table of Contents
+
+1. [Installation Instructions for SWMM](#Installation Instructions for SWMM)
+2. [Installation Instructions for PySWMM on Ubuntu](#Installation Instructions for PySWMM on Ubuntu)
 
 # Installation Instructions for SWMM
 
