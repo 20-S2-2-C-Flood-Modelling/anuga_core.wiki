@@ -1,8 +1,9 @@
 # Table of Contents
 
-[Installation instruction for ANUGA on Ubuntu](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Instructions-for-ANUGA#installation-instruction-for-anuga-on-ubuntu)
-
-
+- [Introduction](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Instructions-for-ANUGA#introduction)
+- [Installation instruction for ANUGA on Ubuntu](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Instructions-for-ANUGA#installation-instruction-for-anuga-on-ubuntu)
+- [Installation instruction for ANUGA on Windows 10 using Ubuntu on Windows](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Instructions-for-ANUGA#installation-instruction-for-anuga-on-windows-10-using-ubuntu-on-windows)
+- [Conclusion](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Instructions-for-ANUGA#conclusion)
 
 # Introduction
 
