@@ -3,6 +3,8 @@
 
 Get the latest version of SWMM from <https://www.epa.gov/water-research/storm-water-management-model-swmm>
 
+Follow the instructions of the installer to install, and then you can run SWMM.
+
 # Installation Instructions for PySWMM on Ubuntu
 
 ## Install PySWMM
@@ -21,10 +23,7 @@ $ git clone https://github.com/OpenWaterAnalytics/pyswmm.git
 
 ## Run sample of PySWMM for Testing
 
-
-### Run Quick Examples of Simulation Module
-
-## Go to the Test Directory
+### Go to the Test Directory
 
 The quick examples for testing should be executed in the corresponding directory.
 
@@ -40,7 +39,7 @@ But it depends on your computer's path settings.
 
 And if we update the test file elsewhere in the future, we will update the path here.
 
-## Run Quick Examples of Simulation Module
+### Run Quick Examples of Simulation Module
 
 Then, you can run some quick examples that steps through a simulation using `python` :
 
