@@ -52,7 +52,7 @@ This chapter is about how to specify how the simulation is run. 8.1 is the most 
 
 ### Chapter 9: Viewing Results
 
-You can skip this.
+9.3 (Time Series Results) will be very useful. It contains a description of the Node Variable "surface flooding", which is the excess overflow when the node is at full depth, in flow units. In PySWMM, this is accessed with the `flooding` function of the `Node` class.
 
 ### Chapter 10: Printing and Copying
 
