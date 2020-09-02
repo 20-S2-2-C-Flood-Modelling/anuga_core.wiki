@@ -52,6 +52,10 @@ This chapter is about how to specify how the simulation is run. 8.1 is the most 
 
 ### Chapter 9: Viewing Results
 
+Under 9.2 (Viewing Summary Results) there is a variable Node Flooding, which has variable "Total flood volume" (p. 139). In PySWMM, you can access this using the `statistics` function of the `Node` class, and look at the index `flooding_volume` of the returned dictionary.
+
+On the same page in 9.2, there is also a variable Node Depth. We can set this with `initial_depth` in PySWMM's `Node` class, and get the depth at each time step with `depth`. `surcharge_depth` may also be worth looking at.
+
 9.3 (Time Series Results) will be very useful. It contains a description of the Node Variable "surface flooding", which is the excess overflow when the node is at full depth, in flow units. In PySWMM, this is accessed with the `flooding` function of the `Node` class.
 
 ### Chapter 10: Printing and Copying
