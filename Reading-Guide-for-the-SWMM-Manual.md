@@ -83,6 +83,7 @@ You can skip this.
  * B11 (Outlet Properties)
  * C4 (Cross-Section Editor)
  * C9 (Inflows Editor)
+ * C19 (Time Series Editor)
 
 ### Appendix D
 
@@ -99,3 +100,4 @@ You can skip this.
      * Section: [XSECTIONS] (related to culverts p. 313)
      * Section: [INFLOWS] (p. 331)
      * Section: [TIMESERIES] (p. 336)
+         * A [TIMESERIES] can be used in the [INFLOW] section.
