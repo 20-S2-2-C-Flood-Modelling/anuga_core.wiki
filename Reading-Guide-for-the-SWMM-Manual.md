@@ -60,7 +60,13 @@ You can skip this.
 
 ### Chapter 11: Files used by SWMM
 
-You can skip this.
+The important parts are:
+
+ * 11.1 (Project Files)
+ * 11.2 (Report and Output Files)
+ * 11.5 (Calibration Files)
+ * 11.6 (Time Series Files)
+ * 11.7 (Interface Files).
 
 ### Chapter 12: Using Add-In Tools
 
