@@ -77,9 +77,9 @@ Sprint 1 (start of semester - 19/08/2020)
 
 Sprint 2 (19/08/2020 - 02/09/2020)
 
-> [2020-08-19 Client Meeting (sprint end/start)](https://docs.google.com/document/d/1pkxORBpc-0SfU_oyCqxczmxs7KlaVyPZL7RJfRDCR48/edit?usp=sharing)
+> [2020-08-19 Client Meeting (sprint end / start)](https://docs.google.com/document/d/1pkxORBpc-0SfU_oyCqxczmxs7KlaVyPZL7RJfRDCR48/edit?usp=sharing)
 
-> [2020-08-19 Team Meeting (sprint start)](https://docs.google.com/document/d/1ZnBXNOj-Jqx6SO_uYdZPlars6H0JniCilBfcoA9xI2M/edit?usp=sharing)
+> [2020-08-19 Team Meeting (sprint review / sprint start)](https://docs.google.com/document/d/1ZnBXNOj-Jqx6SO_uYdZPlars6H0JniCilBfcoA9xI2M/edit?usp=sharing)
 
 > [2020-08-26 Client Meeting](https://docs.google.com/document/d/1A9OFPDastLef0VJmBKX0fM5QJeeLZsB5PRbd-QajyNI/edit?usp=sharing)
 
