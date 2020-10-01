@@ -85,21 +85,60 @@ Sprint 2 (19/08/2020 - 02/09/2020)
 
 > [2020-08-26 Team Meeting](https://docs.google.com/document/d/1DlJlfKMPyyqoO_YJeZl6Aey1x4eywT6jdjrGmDLA3MM/edit?usp=sharing)
 
+Sprint 3 (02/09/2020 - 16/09/2020)
+
+> [2020-09-02 Team Meeting (sprint review / start)](https://docs.google.com/document/d/1ZnBXNOj-Jqx6SO_uYdZPlars6H0JniCilBfcoA9xI2M/edit?usp=sharing)
+
+> [2020-09-09 Client Meeting](https://docs.google.com/document/d/1DfLF25yYnrMsEEs7hfgxwOJLJauWV1SG8EkrmsuiGJI/edit?usp=sharing)
+
+> [2020-09-09 Team Meeting](https://docs.google.com/document/d/1zlJZFkdhDrTZV2k31DUxPXyjwjmosxrcUnzit6wgIgU/edit?usp=sharing)
+
+> [2020-09-16 Client Meeting (sprint end / start)](https://docs.google.com/document/d/1RnVdcKazuPcUvlOWpppkFktT4iBV74ietcgBF9oYuRU/edit?usp=sharing)
+
+Sprint 4 (16/09/2020 - 30/09/2020)
+
+> [2020-09-16 Client Meeting (sprint review / start)](https://docs.google.com/document/d/1noYPr9gOLzWIK26JZeXJfn5a9hDOlRFKqAXDuNBH9_I/edit?usp=sharing)
+
+> [2020-09-23 Client Meeting](https://docs.google.com/document/d/1HS-tL2l-eucJe-CigrFuaxHfc5SK3qZPL8ZVrjUhhps/edit?usp=sharing)
+
+> [2020-09-23 Team Meeting](https://docs.google.com/document/d/1Mup1fkuuTh_Seiyl5hatD0x7yu8xm2BrIRYfc8OXqYo/edit?usp=sharing)
+
+> [2020-09-30 Client Meeting (sprint end / start)](https://docs.google.com/document/d/1nKjNaIwO5UaDU5hRM0d8p8jzIV_UcxFmQvWS6TxX89o/edit?usp=sharing)
+
+Sprint 5 (30/09/2020 - 14/10/2020)
+
+> [2020-09-30 Client Meeting (sprint review / start)](https://docs.google.com/document/d/1zZ1CAanbMxjSQRJ3EzLSul8ew3cga8fRaFBevxe1tY4/edit?usp=sharing)
+
+> [2020-10-07 Client Meeting]()
+
+> [2020-10-07 Team Meeting]()
+
+> [2020-10-14 Client Meeting (sprint end / start)]()
+
+
 ### Development Artefacts
 
 > [Sprint 1](https://drive.google.com/drive/folders/1vmBj6LaNh856jAEzvsyGWSGuSnovIyRs?usp=sharing)
 
 > [Sprint 2](https://drive.google.com/drive/folders/1F4Q5Iqexq1BnQAzWQfQ3h0j9jsK95sl5?usp=sharing)
 
+> [Sprint 3](https://drive.google.com/drive/folders/16FuZxkii7Zbye6nQ--5SRjwLIQtY2AeA?usp=sharing)
+
+> [Sprint 4](https://drive.google.com/drive/folders/1n2aCdY96LGSJd7TsodW_KLTlw4zo7RU-?usp=sharing)
+
+> [Sprint 5](https://drive.google.com/drive/folders/1U98A_bse0_Ww5gdgPW2vMbLV4Y6KDDa9?usp=sharing)
+
 ### Reflection
 
 > [Sprint 1 Reflection (a.k.a. reflection on audit 1 feedback)](https://docs.google.com/document/d/16xBJXXnX3MSNlGU8p7AD8YrlXbIl53kUddITZu9re3k/edit?usp=sharing)
+
+> [Sprint 2 Reflection (a.k.a. reflection on audit 2 feedback)](https://docs.google.com/document/d/158qZOpPC_K8xF1pFweSavP5oiXoaP0sn9ZlicJNDWio/edit?usp=sharing)
 
 ### Client-Provided Resources
 
 > [All Materials](https://drive.google.com/drive/folders/1j-Ex4TJj_q8MZ6cUNJItfzBr-FuQCQ7A?usp=sharing)
 
-> [ldeas shared on Slack](https://docs.google.com/document/d/1uRRW0dEOZgfzpxXeJTrC4DeBQovkaaz06gjDWiu8CeQ/edit?usp=sharing)
+> [Ideas shared on Slack](https://docs.google.com/document/d/1uRRW0dEOZgfzpxXeJTrC4DeBQovkaaz06gjDWiu8CeQ/edit?usp=sharing)
 
 ### Decisions
 
@@ -108,6 +147,8 @@ Sprint 2 (19/08/2020 - 02/09/2020)
 > [Template for Large Decisions](https://docs.google.com/document/d/11qM3a2_Abr2oGtYLgIPA4QjgSELj9RFD4IboVFuBqEg/edit?usp=sharing)
 
 > [2020-08-05 Continuous Integration Tool Selection](https://docs.google.com/document/d/1xt46NBabq5xelkVywf4NLt9Su33GicAFldKurt747fs/edit?usp=sharing)
+
+> [2020-09-14 Decision on how to modify SWMM](https://docs.google.com/document/d/1oXyEDcNLuEXH-2n9xcsxBRuCfLxSPdgJ_H7j2IfxP_E/edit?usp=sharing)
 
 ## Timeline
 
