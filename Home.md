@@ -109,9 +109,9 @@ Sprint 5 (30/09/2020 - 14/10/2020)
 
 > [2020-09-30 Client Meeting (sprint review / start)](https://docs.google.com/document/d/1zZ1CAanbMxjSQRJ3EzLSul8ew3cga8fRaFBevxe1tY4/edit?usp=sharing)
 
-> [2020-10-07 Client Meeting]()
+> [2020-10-07 Client Meeting](https://docs.google.com/document/d/1J4boyEtVzbsoLnc0TiBc0nuD1A3BfXMOohLfNNjnyzM/edit?usp=sharing)
 
-> [2020-10-07 Team Meeting]()
+> [2020-10-07 Team Meeting](https://docs.google.com/document/d/11V6t5q_Nd5PYIO7EqqC1iCGF4E8ZV1WNAomvZi08ocE/edit?usp=sharing)
 
 > [2020-10-14 Client Meeting (sprint end / start)]()
 
