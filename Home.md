@@ -113,7 +113,7 @@ Sprint 5 (30/09/2020 - 14/10/2020)
 
 > [2020-10-07 Team Meeting](https://docs.google.com/document/d/11V6t5q_Nd5PYIO7EqqC1iCGF4E8ZV1WNAomvZi08ocE/edit?usp=sharing)
 
-> [2020-10-14 Client Meeting (sprint end / start)]()
+> [2020-10-14 Client Meeting (sprint end)](https://docs.google.com/document/d/1Z3TEZisl3SOwWadyyjJx8ul4Fm9F5VySaPPQTACzcMg/edit?usp=sharing)
 
 
 ### Development Artefacts
