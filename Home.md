@@ -132,6 +132,7 @@ Sprint 1 (start of semester - 10/03/2021)
 
 <details>
   <summary>2020 artefacts</summary>
+
 > [Sprint 1](https://drive.google.com/drive/folders/1vmBj6LaNh856jAEzvsyGWSGuSnovIyRs?usp=sharing)
 
 > [Sprint 2](https://drive.google.com/drive/folders/1F4Q5Iqexq1BnQAzWQfQ3h0j9jsK95sl5?usp=sharing)
@@ -151,6 +152,7 @@ Sprint 1 (start of semester - 10/03/2021)
 
 <details>
   <summary>2020 reflection</summary>
+
 > [Sprint 1 Reflection (a.k.a. reflection on audit 1 feedback)](https://docs.google.com/document/d/16xBJXXnX3MSNlGU8p7AD8YrlXbIl53kUddITZu9re3k/edit?usp=sharing)
 
 > [Sprint 2 Reflection (a.k.a. reflection on audit 2 feedback)](https://docs.google.com/document/d/158qZOpPC_K8xF1pFweSavP5oiXoaP0sn9ZlicJNDWio/edit?usp=sharing)
@@ -186,7 +188,7 @@ The first sprint will be a bit longer, so that the rest of the sprints will end 
 <img src="https://github.com/rachelwu21/anuga_core/blob/master/20-s2%20timeline.jpg" alt="20-s2-TL" align=center />
 
 * **2021-s1-timeline**
-<img src="https://drive.google.com/file/d/1PSKfPxLyqFDgLxYy5As3vPS-4G5DXtv7/view?usp=sharing />
+<img src="https://github.com/Chen-Huang-326/anuga_core/blob/master/21-s1%20timeline.png?raw=true" alt="21-s1-TL" align=center />
 
 ## Risks
 
