@@ -118,8 +118,20 @@ Sprint 5 (30/09/2020 - 14/10/2020)
 > [2020-10-14 Client Meeting (sprint end)](https://docs.google.com/document/d/1Z3TEZisl3SOwWadyyjJx8ul4Fm9F5VySaPPQTACzcMg/edit?usp=sharing)
 </details>
 
+<details>
+  <summary>2020 meeting minutes</summary>
+
+Sprint 1 (start of semester - 10/03/2021)
+
+> [2021-02-24 Client Meeting](https://docs.google.com/document/d/1tlAb2cCmxQuTGya8f3YNSQieG8ebsSQfv_pd375Gjx0/edit?usp=sharing)
+
+> [2021-02-25 Team Meeting](https://docs.google.com/document/d/1CbNG8xcdKbR5MTqaRrjgpwpSMjHulHrIOBFyywPpWQc/edit?usp=sharing)
+</details>
+
 ### Development Artefacts
 
+<details>
+  <summary>2020 artefacts</summary>
 > [Sprint 1](https://drive.google.com/drive/folders/1vmBj6LaNh856jAEzvsyGWSGuSnovIyRs?usp=sharing)
 
 > [Sprint 2](https://drive.google.com/drive/folders/1F4Q5Iqexq1BnQAzWQfQ3h0j9jsK95sl5?usp=sharing)
@@ -129,12 +141,24 @@ Sprint 5 (30/09/2020 - 14/10/2020)
 > [Sprint 4](https://drive.google.com/drive/folders/1n2aCdY96LGSJd7TsodW_KLTlw4zo7RU-?usp=sharing)
 
 > [Sprint 5](https://drive.google.com/drive/folders/1U98A_bse0_Ww5gdgPW2vMbLV4Y6KDDa9?usp=sharing)
+</details>
+
+<details>
+  <summary>2021 artefacts</summary>
+</details>
 
 ### Reflection
 
+<details>
+  <summary>2020 reflection</summary>
 > [Sprint 1 Reflection (a.k.a. reflection on audit 1 feedback)](https://docs.google.com/document/d/16xBJXXnX3MSNlGU8p7AD8YrlXbIl53kUddITZu9re3k/edit?usp=sharing)
 
 > [Sprint 2 Reflection (a.k.a. reflection on audit 2 feedback)](https://docs.google.com/document/d/158qZOpPC_K8xF1pFweSavP5oiXoaP0sn9ZlicJNDWio/edit?usp=sharing)
+</details>
+
+<details>
+  <summary>2021 reflection</summary>
+</details>
 
 ### Client-Provided Resources
 
@@ -161,7 +185,8 @@ The first sprint will be a bit longer, so that the rest of the sprints will end 
 * **2020-s2-timeline**
 <img src="https://github.com/rachelwu21/anuga_core/blob/master/20-s2%20timeline.jpg" alt="20-s2-TL" align=center />
 
-* **2021-s1-timeline (TBC)**
+* **2021-s1-timeline**
+<img src="https://drive.google.com/file/d/1PSKfPxLyqFDgLxYy5As3vPS-4G5DXtv7/view?usp=sharing />
 
 ## Risks
 
