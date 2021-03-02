@@ -21,12 +21,12 @@ This project will extend the ANUGA Hydro software, which is capable of hydrodyna
 
 |  Name          | UID    | Principal Role | Secondary Role |
 |:--------------:|:------:|:---------------|:---------------|
-| Zhixian (Rachel) Wu | u5807060 | SWMM developer<br>Team leader<br>Minutes taker<br>Landing page maintainer | Documentation (grammar) reviewer<br>Code reviewer (ANUGA)<br>Client manager |
-| Xingnan Pan | u6744662 | ANUGA developer<br>Project Manager | Test developer<br>Code reviewer (SWMM) |
-| Chen Huang | u6735118 | SWMM developer<br>Documention author<br>Minutes taker | Code reviewer (ANUGA)<br>Quality manager<br>Fallback project manager |
-| Lixin Hou | u6456457 | ANUGA developer<br>Documantation author | Client Manager |
-| Mingda Zheng | u6686733 | ANUGA developer<br>Quality manager | Code reviewer (SWMM)<br>Test developer|
-| Yijie Liu | u6890141 | ANUGA developer<br>Quality manager<br>Documentation author | Test developer<br> |
+| Zheyuan Zhang | u6870923 | ANUGA developer<br> ANUGA Viewer supporter| Documentation (grammar) reviewer<br>Code reviewer (ANUGA & SWMM) |
+| Xingnan Pan | u6744662 | ANUGA developer<br>client manager | Test developer<br>Code reviewer (ANUGA & SWMM)<br>Minutes taker |
+| Chen Huang | u6735118 | SWMM developer<br>Team leader | Code reviewer (ANUGA)<br>Landing page maintainer<br>Minutes taker |
+| Lixin Hou | u6456457 | ANUGA developer<br> ANUGA tester<br> Client Manager |Document author<br>Minutes taker| 
+| Mingda Zheng | u6686733 | SWMM developer<br>Quality manager | Code reviewer (SWMM&ANUGA)<br>Test developer|
+| Yijie Liu | u6890141 | ANUGA developer<br>Quality manager | Test developer<br>Documentation author |
 | Zijun Zhang | u6904534 | SWMM developer<br>Documentation author | Code reviewer (ANUGA) |
 
 ## Stakeholders
@@ -45,7 +45,7 @@ This project will extend the ANUGA Hydro software, which is capable of hydrodyna
 
 ### Statement of Work
 
-> [V.1](https://drive.google.com/file/d/1Hb2j2KeJzwX2FM4dNMCTmS8V8kXxqOQD/view?usp=sharing)
+> [SoW_2020_S2](https://drive.google.com/file/d/1Hb2j2KeJzwX2FM4dNMCTmS8V8kXxqOQD/view?usp=sharing)
 
 ### Sprint Stories
 
@@ -60,6 +60,8 @@ This project will extend the ANUGA Hydro software, which is capable of hydrodyna
 > Zoom
 
 ### Meeting Minutes
+<details>
+  <summary>2020 meeting minutes</summary>
 
 Sprint 1 (start of semester - 19/08/2020)
 
@@ -114,7 +116,7 @@ Sprint 5 (30/09/2020 - 14/10/2020)
 > [2020-10-07 Team Meeting](https://docs.google.com/document/d/11V6t5q_Nd5PYIO7EqqC1iCGF4E8ZV1WNAomvZi08ocE/edit?usp=sharing)
 
 > [2020-10-14 Client Meeting (sprint end)](https://docs.google.com/document/d/1Z3TEZisl3SOwWadyyjJx8ul4Fm9F5VySaPPQTACzcMg/edit?usp=sharing)
-
+</details>
 
 ### Development Artefacts
 
