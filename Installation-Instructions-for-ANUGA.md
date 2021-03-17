@@ -27,7 +27,7 @@ Download and run the [Miniconda](http://conda.pydata.org/miniconda.html) install
 
 - Install miniconda: https://docs.conda.io/en/latest/miniconda.html
 
-- Or, on Ubuntu this would be a command like
+- On Ubuntu, run a command like
 
   ```
       sh Miniconda3-latest-Linux-x86_64.sh
