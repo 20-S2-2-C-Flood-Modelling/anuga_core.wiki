@@ -137,6 +137,12 @@ Sprint 1 (start of semester - 10/03/2021)
 
 > [2021-03-11 Team Meeting](https://docs.google.com/document/d/1EMLx0VP1sVviFodUJSAYhRie13j4pxxVePzEMKXQ7Ac/edit?usp=sharing)
 
+Sprint 2 (11/03/2021 - 25/03/2021)
+
+> [2021-03-17 Client Meeting](https://docs.google.com/document/d/1vvYnhmuehFbAQwP1izhrbwUrKapO8y_fz6Z3dsTz3WA/edit?usp=sharing)
+
+> [2021-03-18 Team Meeting](https://docs.google.com/document/d/1fI8KahNZdZo6EIl7br-pT8Z28s-mMuowsiURdriCq_M/edit?usp=sharing)
+
 </details>
 
 ### Development Artefacts
@@ -171,6 +177,10 @@ Sprint 1 (start of semester - 10/03/2021)
 
 <details>
   <summary>2021 reflection</summary>
+  
+> [Regular reflection](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Regular-Reflection)
+
+> [Sprint 1 Reflection (a.k.a. reflection on audit 1 feedback)](https://docs.google.com/document/d/16mQ6mBvenPgD2M7nqH3rZIdu_E8vsPLCrYzztQrCBcw/edit?usp=sharing)  
 </details>
 
 ### Client-Provided Resources
