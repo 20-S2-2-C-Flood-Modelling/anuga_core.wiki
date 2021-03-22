@@ -214,7 +214,7 @@ to your anuga root repository, also remember to check bugs with
 
 `conda info -a`
 
-# Build and install anuga
+Build and install anuga
 
 `python setup.py build`
 `python setup.py install`
