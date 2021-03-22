@@ -207,7 +207,9 @@ Upstream has upload the latest version. Several new model libraries have been up
 If you have already set up conda environment on your computer, then just do these command in shell
 
 `pip install triangle`
+
 `pip install Pmw`
+
 `pip install pymetis`
 
 to your anuga root repository, also remember to check bugs with
@@ -217,4 +219,5 @@ to your anuga root repository, also remember to check bugs with
 Build and install anuga
 
 `python setup.py build`
+
 `python setup.py install`
