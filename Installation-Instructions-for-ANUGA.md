@@ -201,3 +201,20 @@ Then re-install the latest version of the code and check the unit tests via:
    python runtests.py
    python run_validations.py
 ```
+
+Upstream has upload the latest version. Several new model libraries have been uploaded, to ensure your project working precisely, remember to download, update, build and install.
+
+If you have already set up conda environment on your computer, then just do these command in shell
+
+`pip install triangle`
+`pip install Pmw`
+`pip install pymetis`
+
+to your anuga root repository, also remember to check bugs with
+
+`conda info -a`
+
+# Build and install anuga
+
+`python setup.py build`
+`python setup.py install`
