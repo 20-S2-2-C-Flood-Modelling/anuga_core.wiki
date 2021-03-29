@@ -213,6 +213,11 @@ The first sprint will be a bit longer, so that the rest of the sprints will end 
 * **2021-s1-timeline**
 <img src="https://github.com/Chen-Huang-326/anuga_core/blob/master/21-s1%20timeline.png?raw=true" alt="21-s1-TL" align=center />
 
+## Milestone
+
+* **2021-s1-milestone**
+<img src="https://github.com/ZijunZhang-Zoe/anuga_core_backup/blob/master/2021%20S1%20Rococo%20Milestone.png" alt="21-s1-MS" align=center />
+
 ## Risks
 
 |Risk ID|Risk points|Mitigation measures|
