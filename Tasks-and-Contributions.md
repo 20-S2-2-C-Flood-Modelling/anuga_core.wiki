@@ -13,7 +13,7 @@ This log only contains the tasks of research and documentation (Which cannot be 
 |7|2021-03-18| one week| Zijun Zhang| Construct the Gantt chart to briefly demonstrate the goals of the semester and each sprint|cancelled|
 |8|2021-03-18| one week| Chen Huang| Construct a separate file to briefly log the reflection of each sprint and visualizing on the landing page|[Regular Reflection](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Regular-Reflection)| 
 |9|2021-03-21| -| Chen Huang|Debug the pipe system ".inp" files as water cannot be coupled|Change the simulation mode from "Kinematic" to "Dynwave"|
-|10|2021-03-21_|Chen Huang|Try to contact with the author of feature-2d-flood to ask suggestions about the potential water loss in coupling openings|Email[haven't got response]|
+|10|2021-03-21| -|Chen Huang|Try to contact with the author of feature-2d-flood to ask suggestions about the potential water loss in coupling openings|Email[haven't got response]|
 |11|2021-03-21|-| Yijie|Update the install & updating instruction of ANUGA due to the new libs| [Installation Guide Version 2021.3.21](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Guide-Version-2021.3.21)
 |12|2021-03-21| one week|Pan, Lixin, Yijie, Ming|Debugging the Y-shape case and finish the coding tasks|[Y-shape case](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/blob/Pan/pan_examples/test_Yshape.py)|
 |13|2021-03-25| one week|Zijun Zhang|Using mind chart to replace the Gantt chart to show the deliverables on landing page|[Mind chart on landing page](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki)|
