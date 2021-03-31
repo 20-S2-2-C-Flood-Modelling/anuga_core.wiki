@@ -1,5 +1,12 @@
 # ANUGA Community TechLauncher Project
 
+## Tasks and contributions
+> The tasks of coding part can be found in the git histroy in different branches.
+
+Branch aims at testing the code by different developers, after getting a convinced result and confirmed by the team and clients, the results will be merged to master branch
+
+> The research tasks are logged in [Tasks and Contributions](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Tasks-and-Contributions)
+
 ## Table of Contents
 
 1. [Overview](#overview)
