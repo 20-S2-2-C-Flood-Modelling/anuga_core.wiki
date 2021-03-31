@@ -19,6 +19,6 @@ This log only contains the tasks of research and documentation (Which cannot be 
 |13|2021-03-25| one week|Zijun Zhang|Using mind chart to replace the Gantt chart to show the deliverables on landing page|[Mind chart on landing page](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki)|
 |14|2021-03-25| one week|Zijun Zhang, Mingda Zhent & Chen Huang|Investigate swmm errors with different settings|[Error analysis for Y-shape case](https://drive.google.com/file/d/1JgG9ztObW9Kc1OC-wFFVc1N4wR0RKkwL/view?usp=sharing) & [Error analysis for simple pipe](https://drive.google.com/file/d/1gKHEuaLR6SRx2FGBmZNm8VZCEvbp0DB_/view?usp=sharing)|
 |15|2021-03-25| one week|ANUGA developers|Validate the loss function on ANUGA end|-|
-|16|
+|16|2021-03-25| one week|Zheyuan Zhang|Update the install and update instruction of pySWMM|[Instruction of pySWMM](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Instructions-for-the-original-versions-of-SWMM-&-PySWMM)|
 
 
