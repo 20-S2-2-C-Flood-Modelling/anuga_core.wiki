@@ -195,7 +195,7 @@ Sprint 2 (11/03/2021 - 25/03/2021)
   
 > [Regular reflection](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Regular-Reflection)
 
-> [Sprint 1 Reflection (a.k.a. reflection on audit 1 feedback)](https://docs.google.com/document/d/16mQ6mBvenPgD2M7nqH3rZIdu_E8vsPLCrYzztQrCBcw/edit?usp=sharing)  
+> [Audit 1 Reflection (a.k.a. reflection on audit 1 feedback)](https://docs.google.com/document/d/16mQ6mBvenPgD2M7nqH3rZIdu_E8vsPLCrYzztQrCBcw/edit?usp=sharing)  
 </details>
 
 ### Client-Provided Resources
