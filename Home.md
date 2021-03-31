@@ -145,6 +145,8 @@ Sprint 2 (11/03/2021 - 25/03/2021)
 
 > [2021-03-25 Team Meeting](https://docs.google.com/document/d/17Ai_G2nQyi35j8ojKrRBeazfdpnrg-L6F2A_yXpeLKE/edit?usp=sharing)
 
+> [2021-03-31 Client Meeting](https://docs.google.com/document/d/1eeBxwl1e_jLnlGUPpf2fKrhmcokyOpOu9y3vRyAnXus/edit?usp=sharing)
+
 </details>
 
 ### Development Artefacts
