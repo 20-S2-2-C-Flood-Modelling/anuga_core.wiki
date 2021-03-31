@@ -50,6 +50,10 @@ This project will extend the ANUGA Hydro software, which is capable of hydrodyna
 
 > [All Materials](https://drive.google.com/drive/folders/16Z4aiFDwxBb5qRQU78bVDZmsvFZOTPmk?usp=sharing)
 
+> [Manual of SWMM](https://drive.google.com/file/d/1_YI7RjWTd7yBg0Ye6NhNZPjmodK34hSE/view?usp=sharing)
+
+> [Libs instruction in pySWMM](https://pyswmm.readthedocs.io/en/stable/overview.html)
+
 ### Statement of Work
 
 > [SoW_2020_S2](https://drive.google.com/file/d/1Hb2j2KeJzwX2FM4dNMCTmS8V8kXxqOQD/view?usp=sharing)
