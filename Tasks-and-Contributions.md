@@ -1,11 +1,24 @@
 # Tasks and Contributions
 
-This log only contains the tasks of research and documentation. The coding log can be checked in git histories in different branches. 
+This log only contains the tasks of research and documentation (Which cannot be found in the git history). The coding log can be checked in git histories in different branches. 
 
 |No. |Update date |Duration| Members    | Overviews of Task    | Link to Details |
 |:--------------:|:-----------:|:------:|:---------------|:--|:----:|
 |1|2021-03-11| one week |ANUGA developers and SWMM developers| Learn the new libs in ANUGA|[New lib learning outcome](https://docs.google.com/document/d/1PuvEQM0brV_urakY4JpIxTewAmc0Fhtt80VIUou2jdY/edit?usp=sharing)|
 |2|2021-03-11| one week |ANUGA developers and Chen| Learn clients example constructed with new libs|[test_volume_inlet_op.py](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/blob/master/pan_examples/test_volume_inlet_op.py) & [test_volume_inlet_op2.py](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/blob/master/pan_examples/test_volume_inlet_op2.py)|
 |3|2021-03-11| one week|Zijun Zhang|Check the reason of water loss on pySWMM end|[Brief conclusion of Continues Error](https://drive.google.com/file/d/18Lf4fQXxKiCykfG0PI42neCPOF0n5fBe/view?usp=sharing) & [Continue errors introduced in SWMM Manual](https://drive.google.com/file/d/1Py4DXjGSilKp6dskxra3VeoWGZOJVeUU/view?usp=sharing)|
-|4|2021-03-21|-| Yijie|Update the install & updating instruction of ANUGA due to the new libs| [Installation Guide Version 2021.3.21](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Guide-Version-2021.3.21)
-|5|
+|4|2021-03-11| one week|Chen Huang|Construct the input file of pipe system for Y-shape case, and study the limitation when constructing the pipe system.|[2inlets_simple.inp](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/blob/Pan/pan_examples/2inlets_simple.inp) & [3inlets_simple.inp](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/blob/Pan/pan_examples/3inlets_simple.inp) & [Y-shape pipe research on SWMM](https://drive.google.com/file/d/1NCCrcLpN0C9LQ0x_3j9Ud1p59zJRXTVm/view?usp=sharing)|
+|5|2021-03-11| two weeks|Zheyuan Zhang & Lixin Hou|Inspect the reason why the sequence of simulation steps affects the water loss; whether it is attributed to the coupling method |-|
+|6|2021-03-18| one week| Pan| Implement the basic coupling and check with the "pipe test.inp" to validate the model|-|
+|7|2021-03-18| one week| Zijun Zhang| Construct the Gantt chart to briefly demonstrate the goals of the semester and each sprint|cancelled|
+|8|2021-03-18| one week| Chen Huang| Construct a separate file to briefly log the reflection of each sprint and visualizing on the landing page|[Regular Reflection](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Regular-Reflection)| 
+|9|2021-03-21| -| Chen Huang|Debug the pipe system ".inp" files as water cannot be coupled|Change the simulation mode from "Kinematic" to "Dynwave"|
+|10|2021-03-21_|Chen Huang|Try to contact with the author of feature-2d-flood to ask suggestions about the potential water loss in coupling openings|Email[haven't got response]|
+|11|2021-03-21|-| Yijie|Update the install & updating instruction of ANUGA due to the new libs| [Installation Guide Version 2021.3.21](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Guide-Version-2021.3.21)
+|12|2021-03-21| one week|Pan, Lixin, Yijie, Ming|Debugging the Y-shape case and finish the coding tasks|[Y-shape case](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/blob/Pan/pan_examples/test_Yshape.py)|
+|13|2021-03-25| one week|Zijun Zhang|Using mind chart to replace the Gantt chart to show the deliverables on landing page|[Mind chart on landing page](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki)|
+|14|2021-03-25| one week|Zijun Zhang, Mingda Zhent & Chen Huang|Investigate swmm errors with different settings|[Error analysis for Y-shape case](https://drive.google.com/file/d/1JgG9ztObW9Kc1OC-wFFVc1N4wR0RKkwL/view?usp=sharing) & [Error analysis for simple pipe](https://drive.google.com/file/d/1gKHEuaLR6SRx2FGBmZNm8VZCEvbp0DB_/view?usp=sharing)|
+|15|2021-03-25| one week|ANUGA developers|Validate the loss function on ANUGA end|-|
+|16|
+
+
