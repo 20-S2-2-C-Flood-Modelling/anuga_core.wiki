@@ -15,10 +15,10 @@ This log only contains the tasks of research and documentation (Which cannot be 
 |9|2021-03-21| -| Chen Huang|Debug the pipe system ".inp" files as water cannot be coupled|Change the simulation mode from "Kinematic" to "Dynwave"|
 |10|2021-03-21| -|Chen Huang|Try to contact with the author of feature-2d-flood to ask suggestions about the potential water loss in coupling openings|Email[haven't got response]|
 |11|2021-03-21|-| Yijie|Update the install & updating instruction of ANUGA due to the new libs| [Installation Guide Version 2021.3.21](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Guide-Version-2021.3.21)
-|12|2021-03-21| one week|Pan, Lixin, Yijie, Ming|Debugging the Y-shape case and finish the coding tasks|[Y-shape case](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/blob/Pan/pan_examples/test_Yshape.py)|
+|12|2021-03-21| one week|Pan, Lixin, Yijie, Ming|Debugging the Y-shape case and finish the coding tasks|[Y-shape case](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/blob/Pan/pan_examples/test_Yshape.py) & [report](https://drive.google.com/file/d/1Qnej9HBsD64QtUwRuXbJNfPAsFuvWQki/view?usp=sharing)|
 |13|2021-03-25| one week|Zijun Zhang|Using mind chart to replace the Gantt chart to show the deliverables on landing page|[Mind chart on landing page](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki)|
 |14|2021-03-25| one week|Zijun Zhang, Mingda Zhent & Chen Huang|Investigate swmm errors with different settings|[Error analysis for Y-shape case](https://drive.google.com/file/d/1JgG9ztObW9Kc1OC-wFFVc1N4wR0RKkwL/view?usp=sharing) & [Error analysis for simple pipe](https://drive.google.com/file/d/1gKHEuaLR6SRx2FGBmZNm8VZCEvbp0DB_/view?usp=sharing)|
-|15|2021-03-25| one week|ANUGA developers|Validate the loss function on ANUGA end|-|
+|15|2021-03-25| one week|ANUGA developers|Validate the loss function on ANUGA end|[inlet.volume vs culvert.volume(report)](https://drive.google.com/file/d/1RJU8MbrzCh5TbC1pNSjNdeVzpQqjfJAY/view?usp=sharing)|
 |16|2021-03-25| one week|Zheyuan Zhang|Update the install and update instruction of pySWMM|[Instruction of pySWMM](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/wiki/Installation-Instructions-for-the-original-versions-of-SWMM-&-PySWMM)|
 
 
