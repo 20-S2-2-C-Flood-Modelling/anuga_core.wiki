@@ -158,6 +158,22 @@ Sprint 2 (11/03/2021 - 25/03/2021)
 
 > [2021-03-31 Client Meeting](https://docs.google.com/document/d/1eeBxwl1e_jLnlGUPpf2fKrhmcokyOpOu9y3vRyAnXus/edit?usp=sharing)
 
+Sprint 3 (31/03/2021 - 14/04/2021)
+
+> [2021-04-01 Team Meeting](https://docs.google.com/document/d/1OsAh5eMCa4W62WWDq1kfosutEQKFaKYlO7QZnZPd-hw/edit?usp=sharing)
+
+> [2021-04-06 Team Meeting](https://docs.google.com/document/d/1O5m18fo85bOPDi61CpvtaQGSvb3VnT6ulWsf6la-_qE/edit?usp=sharing)
+
+> [2021-04-07 Client Meeting](https://docs.google.com/document/d/1raxcKKcW3V7CeTd7pDfGsec3qvUKR3jp9hfTXsqLaF0/edit?usp=sharing)
+
+Sprint 4 (14/04/2021 - 28/04/2021)
+
+> [2021-04-21 Client Meeting](https://docs.google.com/document/d/1GSD14GAopfcd0-4blpVnuFYmlCMep6q6VRm6ek_nBlM/edit?usp=sharing)
+
+> [2021-04-23 Team Meeting](https://docs.google.com/document/d/1nVZPvK_sKacBTr5StzMtUzOdho7zFJSkRpC4PYAtmWo/edit?usp=sharing)
+
+> [2021-04-28 Client Meeting](https://docs.google.com/document/d/1nZp8vHTxV7A8N59VJSbY9ajhD3ft-K5f1BHJcz13YJM/edit?usp=sharing)
+
 </details>
 
 ### Development Artefacts
