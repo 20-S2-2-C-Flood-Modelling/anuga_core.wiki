@@ -24,5 +24,6 @@ This log only contains the tasks of research and documentation (Which cannot be 
 |18|2021-04-05| -|Lixin Hou|summarize the difference between two different ".inp" files and found increase the maximum depth of node[J1] would decrease the water loss|[difference between parameters in .inp files](https://docs.google.com/spreadsheets/d/11KBW61vBMgJQNCjFMyGLuM4Tt0s-yZZgpWampBDCSR4/edit?usp=sharing)|
 |19|2021-04-21| -|Zijun Zhang|Report: A guess and attempt about solving water loss|[A guess and attempt about solving water loss](https://drive.google.com/file/d/1GG8-UuhiVQ9adcpWAKDEK7Bfb9QJqLF0/view?usp=sharing)|
 |20|2021-04-27| -|Pan|Isolated pyswmm report|[report](https://app.neptune.ai/panxnan/test/experiments?split=tbl&dash=charts&viewId=standard-view)|
+|21|2021-05-05| one week| Chen, Lixin| water loss revise by flooding|[water loss study](https://drive.google.com/file/d/16IWwR9PaQTvG2UuwWQy0hXg-7AMKM2jH/view?usp=sharing)|
 
 
