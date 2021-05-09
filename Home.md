@@ -283,7 +283,7 @@ The first sprint will be a bit longer, so that the rest of the sprints will end 
 ## Milestone
 
 * **2021-s1-milestone**
-<img src="https://github.com/ZijunZhang-Zoe/anuga_core_backup/blob/master/2021%20S1%20Rococo%20Milestone.png" alt="21-s1-MS" align=center />
+<img src="https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/blob/a47ab896b346e5f1076e1fe5877d9bd693dc792c/2021%20Semester%201%20Rococo.png" alt="21-s1-MS" align=center />
 
 ## Risks
 
