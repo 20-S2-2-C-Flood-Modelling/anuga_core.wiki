@@ -254,13 +254,19 @@ Sprint 5 (28/04/2021 - 12/05/2021)
 
 ### Decisions
 
+* **Small decision log**
+
 > [Log for Small Decisions](https://docs.google.com/spreadsheets/d/1uPZlRMNaRBlZnUdfNPVQ4e_S48npiRRkqP9GHJUyXS4/edit?usp=sharing)
 
-> [Template for Large Decisions](https://docs.google.com/document/d/11qM3a2_Abr2oGtYLgIPA4QjgSELj9RFD4IboVFuBqEg/edit?usp=sharing)
+* **Details of large decisions**
 
+> [Template for Large Decisions](https://docs.google.com/document/d/11qM3a2_Abr2oGtYLgIPA4QjgSELj9RFD4IboVFuBqEg/edit?usp=sharing)
+ 
 > [2020-08-05 Continuous Integration Tool Selection](https://docs.google.com/document/d/1xt46NBabq5xelkVywf4NLt9Su33GicAFldKurt747fs/edit?usp=sharing)
 
 > [2020-09-14 Decision on how to modify SWMM](https://docs.google.com/document/d/1oXyEDcNLuEXH-2n9xcsxBRuCfLxSPdgJ_H7j2IfxP_E/edit?usp=sharing)
+
+> [2021-03-03 S1 Project Plan and Schedule](https://docs.google.com/document/d/12Dm8AFk2yBPrwrr_NPfRzOIgAFwdNHE-jEgiHkueDsc/edit?usp=sharing)
 
 ## Timeline
 
