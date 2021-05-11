@@ -29,7 +29,6 @@ This log only contains the tasks of research and documentation (Which cannot be 
 |23|2021-04-27| one week| Chen, Lixin| water loss revise by flooding|[water loss study](https://drive.google.com/file/d/16IWwR9PaQTvG2UuwWQy0hXg-7AMKM2jH/view?usp=sharing)|
 |24|2021-04-27| two weeks| Zijun, Ming, Lixin| showcase video|[Showcase video](https://drive.google.com/file/d/10Ah6tJqJiqcLe_YSf-aIpR7QacMrDHu9/view?usp=sharing)|
 |25|2021-05-03| one week| Pan| Flooding research|[report link](https://www.evernote.com/l/AopUQSfvhPRCHKYkINA-R7n8-EXHbHDmCUY)|
-
 |26|2021-05-06| one week| Zheyuan| Research documents added for swmm coupling and stride|[swmm stride link](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/blob/Zheyuan/zzyyshape_validate/swmm_coupling_stride.py), [swmm coupling link](https://github.com/20-S2-2-C-Flood-Modelling/anuga_core/blob/Zheyuan/zzyyshape_validate/swmm_coupling_flow.md)|
 
 
