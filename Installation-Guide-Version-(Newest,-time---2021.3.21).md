@@ -1,9 +1,11 @@
 # Installation Guide
 The total installation contains four parts:
- * ANUGA installation
- * Config conda environment
- * Clone original PySWMM project
- * Development version of PySWMM installation
+ * Anuga
+     * ANUGA installation
+     * Config conda environment
+ * SWMM
+     * Clone original PySWMM project
+     * Development version of PySWMM installation
 
 ## ANUGA installation
 ### Miniconda
@@ -19,7 +21,7 @@ If it asks for whether you wish the installer to initialize Miniconda3 by runnin
 
 To ensure the path is set correctly, you should run the activate script. It lives in the miniconda3/bin directory. The miniconda3 directory should be located in your home directory.
 
-You will have to run the activate script every time you open up a terminal to run anuga. I suggest adding the command source ~/miniconda3/bin/activate to your .bashrc file.
+You will have to run the activate script every time you open up a terminal to run anuga. Highly recommand adding the command source ~/miniconda3/bin/activate to your .bashrc file.
 ### Install the c compilers
 You need to compile the c extensions in ANUGA. In Ubuntu you would install compiler as follows
 ```
