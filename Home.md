@@ -27,6 +27,7 @@ Branch aims at testing the code by different developers, after getting a convinc
 8. [Technical Constraints](#technical-constraints)
 9. [Tasks and contributions](#tasks-and-contributions)
 10. [Relevant Repo](#relevant-repo)
+11. [Handover](#handover)
 
 ## Overview
 
@@ -314,6 +315,12 @@ The first sprint will be a bit longer, so that the rest of the sprints will end 
 ## Technical Constraints
 
 The end modelling software must be a coupling between ANUGA and SWMM. There are no other open-source options for this type of software. And even if there were, the team was commissioned by the clients to improve the existing ANUGA Hydro software in a specific way. 
+
+## Handover
+
+[Handover](https://drive.google.com/file/d/1E4uAqFNIihY-YQ7enb-fS_wsHjZXfy7L/view?usp=sharing)        
+
+The handover document contains all the important information and instruction links about the project.
 
 ## Build Status
 [![Build Status](https://travis-ci.com/20-S2-2-C-Flood-Modelling/anuga_core.svg?branch=master)](https://travis-ci.com/20-S2-2-C-Flood-Modelling/anuga_core)
